@@ -52,10 +52,8 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 ---
 
 ## Observation
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-11 at 19 19 37" src="https://github.com/user-attachments/assets/2f1c1faf-21a4-4b11-b57c-e11d6864bc36" />
 
-*(Include your own table relevant to the experiment.)*
-
----
 
 ## Precautions
 
